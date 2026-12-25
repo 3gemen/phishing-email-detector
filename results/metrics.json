@@ -1,0 +1,53 @@
+{
+  "emails": 74890,
+  "random_split": {
+    "f1": 0.9844,
+    "recall": 0.9868,
+    "false_alarm_rate": 0.0176
+  },
+  "unseen_source": {
+    "CEAS_08": {
+      "f1": 0.9117,
+      "recall": 0.9173,
+      "false_alarm_rate": 0.0886
+    },
+    "Enron": {
+      "f1": 0.8556,
+      "recall": 0.88,
+      "false_alarm_rate": 0.1705
+    },
+    "SpamAssasin": {
+      "f1": 0.9059,
+      "recall": 0.949,
+      "false_alarm_rate": 0.0604
+    },
+    "Ling": {
+      "f1": 0.853,
+      "recall": 0.9061,
+      "false_alarm_rate": 0.0417
+    },
+    "Nigerian_Fraud": {
+      "f1": null,
+      "recall": 0.9936,
+      "false_alarm_rate": null
+    },
+    "Nazario": {
+      "f1": null,
+      "recall": 0.6449,
+      "false_alarm_rate": null
+    }
+  },
+  "source_guess_accuracy": 0.9784,
+  "website_answers": {
+    "phishing (Nazario)": {
+      "suspicious": 0.4308,
+      "not_sure": 0.3636,
+      "normal": 0.2056
+    },
+    "normal emails": {
+      "suspicious": 0.0471,
+      "not_sure": 0.1836,
+      "normal": 0.7693
+    }
+  }
+}
